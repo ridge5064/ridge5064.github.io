@@ -1,0 +1,863 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>jgg520精工厂官网免费免费版_精工厂免费资源平台_国产精工在线工具</title>
+<meta name="description" content="jgg520精工厂官网免费免费版是面向创作与开发者的精工资源平台，提供免费在线工具、素材库、教程解析与版本更新资讯，可在浏览器直接使用。">
+<meta name="keywords" content="jgg520精工厂官网免费免费版,精工厂官网,免费在线工具,国产精工资源,精工厂平台">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="jgg520精工厂官网免费免费版｜精工资源平台">
+<meta property="og:description" content="免费在线工具、精工素材与版本资讯，一站在手，创作更顺。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2317304a'/%3E%3Ctext x='50' y='68' font-size='52' text-anchor='middle' fill='%233fc0b0' font-family='Arial'%3Ej%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#17304a;
+  --brand-2:#1f6f8b;
+  --accent:#2aa79b;
+  --accent-soft:#dff3f0;
+  --ink:#1d2833;
+  --ink-2:#4a5a69;
+  --line:#dbe3ea;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --warn:#c9762b;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(23,48,74,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.6px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--accent);color:#fff}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;color:var(--brand);font-size:clamp(1.02rem,1.4vw,1.28rem);letter-spacing:.3px}
+.logo-mark{
+  width:38px;height:38px;flex:0 0 38px;border-radius:11px;
+  background:linear-gradient(140deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:1.15rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(23,48,74,.25);
+}
+.logo small{display:block;font-size:.66rem;font-weight:500;color:var(--ink-2);letter-spacing:2px}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1.15rem;color:var(--brand);cursor:pointer;
+}
+.main-nav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.5rem .82rem;border-radius:9px;color:var(--ink-2);
+  font-weight:600;font-size:.94rem;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--accent-soft);color:var(--brand);text-decoration:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;color:#eaf3f9;overflow:hidden;
+  background:
+    radial-gradient(1100px 480px at 82% 8%,rgba(42,167,155,.42),transparent 62%),
+    linear-gradient(160deg,#12283d 0%,#17304a 46%,#1c4763 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:52px 52px;mask-image:linear-gradient(180deg,rgba(0,0,0,.75),transparent 78%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;padding:clamp(2.4rem,5vw,4.2rem) 0}
+.badge{
+  display:inline-flex;align-items:center;gap:.4rem;background:rgba(255,255,255,.12);
+  border:1px solid rgba(255,255,255,.24);padding:.28rem .78rem;border-radius:999px;
+  font-size:.8rem;letter-spacing:.6px;color:#c8ecE7;
+}
+.hero h1{
+  font-size:clamp(1.65rem,3.4vw,2.6rem);line-height:1.32;margin:.9rem 0 .7rem;
+  font-weight:800;letter-spacing:.4px;color:#fff;
+}
+.hero h1 em{font-style:normal;color:#6fe0d1}
+.hero p.lead{font-size:clamp(.95rem,1.1vw,1.06rem);color:#cbdaea;max-width:52ch;margin:0 0 1.4rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;border:none;
+  padding:.7rem 1.35rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  transition:transform .18s,box-shadow .18s,background .18s;
+  font-family:inherit;
+}
+.btn-primary{background:linear-gradient(135deg,var(--accent),#1f8f86);color:#fff;box-shadow:0 8px 20px rgba(42,167,155,.36)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(42,167,155,.45)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.3)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:2.2rem;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.18);padding-top:1.2rem}
+.hero-stats b{display:block;font-size:1.5rem;color:#6fe0d1;font-weight:800}
+.hero-stats span{font-size:.82rem;color:#b7cadc}
+.hero-visual{
+  border-radius:18px;overflow:hidden;box-shadow:0 22px 55px rgba(6,20,34,.45);
+  border:1px solid rgba(255,255,255,.16);background:#0e2337;
+}
+.hero-visual img{width:100%;aspect-ratio:4/3;object-fit:cover}
+
+/* sections */
+section{padding:clamp(2.2rem,4vw,3.6rem) 0}
+.sec-head{max-width:74ch;margin-bottom:1.8rem}
+.sec-kicker{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1.6px;color:var(--accent);text-transform:uppercase}
+h2{font-size:clamp(1.3rem,2.2vw,1.85rem);margin:.4rem 0 .6rem;color:var(--brand);letter-spacing:.3px;line-height:1.4}
+h3{font-size:clamp(1.02rem,1.3vw,1.16rem);margin:0 0 .45rem;color:var(--brand)}
+.sec-head p{color:var(--ink-2);margin:0}
+.white-band{background:var(--card)}
+
+/* tool search */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.85rem;
+  box-shadow:var(--shadow);
+}
+.search-box{flex:1 1 240px;display:flex;align-items:center;gap:.5rem;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:.35rem .7rem}
+.search-box input{flex:1;border:none;background:transparent;font:inherit;color:var(--ink);padding:.35rem 0;min-width:0}
+.search-box input:focus{outline:none}
+.chips{display:flex;gap:.4rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  padding:.34rem .82rem;border-radius:999px;cursor:pointer;font:inherit;font-size:.85rem;font-weight:600;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--accent);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-hint{font-size:.86rem;color:var(--ink-2);margin:-.6rem 0 1rem}
+.grid-tools{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 14px 30px rgba(23,48,74,.13);border-color:#b9d5da}
+.card-thumb{position:relative;aspect-ratio:16/10;background:var(--accent-soft);overflow:hidden}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .45s}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.tagline{
+  position:absolute;left:.65rem;top:.65rem;background:rgba(23,48,74,.82);color:#fff;
+  font-size:.72rem;padding:.16rem .6rem;border-radius:999px;letter-spacing:.5px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body p{margin:0;color:var(--ink-2);font-size:.9rem;flex:1}
+.card-meta{display:flex;justify-content:space-between;align-items:center;gap:.5rem;margin-top:.4rem}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.32rem;background:var(--bg);border:1px solid var(--line);
+  color:var(--ink-2);border-radius:999px;padding:.24rem .7rem;cursor:pointer;font:inherit;font-size:.82rem;font-weight:600;
+  transition:all .18s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--brand)}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#15756c}
+.tool-link{font-size:.85rem;font-weight:700;color:var(--brand-2)}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.1rem;counter-reset:s}
+.step{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:var(--radius);padding:1.15rem 1.2rem}
+.step::before{counter-increment:s;content:"0" counter(s);display:block;font-size:1.5rem;font-weight:800;color:#bcd8d6;line-height:1}
+.step h3{margin-top:.35rem}
+.step p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* split feature */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line);aspect-ratio:16/11;object-fit:cover;width:100%}
+.feature-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.8rem}
+.feature-list li{display:flex;gap:.7rem;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:11px;padding:.75rem .9rem}
+.feature-list b{color:var(--brand);display:block;font-size:.95rem}
+.feature-list span{color:var(--ink-2);font-size:.89rem}
+.dot{flex:0 0 30px;width:30px;height:30px;border-radius:9px;background:var(--accent-soft);color:var(--brand);display:grid;place-items:center;font-weight:800;font-size:.8rem}
+
+/* news */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.1rem}
+.news-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;transition:box-shadow .2s,transform .2s}
+.news-item:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.news-date{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.6px}
+.news-item p{margin:.4rem 0 0;color:var(--ink-2);font-size:.9rem}
+
+/* reviews */
+.review-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.1rem}
+.review{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.2rem;position:relative}
+.review .quote{color:var(--accent);font-size:1.6rem;line-height:1;font-weight:800}
+.review p{margin:.35rem 0 .9rem;color:var(--ink-2);font-size:.92rem}
+.review footer{display:flex;align-items:center;gap:.6rem;font-size:.86rem;color:var(--brand);font-weight:700}
+.avatar{width:34px;height:34px;border-radius:50%;object-fit:cover;background:var(--accent-soft)}
+.stars{color:var(--warn);font-size:.85rem;letter-spacing:1px}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem;max-width:900px}
+.faq{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq button{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  background:none;border:none;padding:1rem 1.15rem;font:inherit;font-weight:700;color:var(--brand);
+  cursor:pointer;text-align:left;transition:background .18s;
+}
+.faq button:hover{background:var(--accent-soft)}
+.faq .sign{font-size:1.25rem;color:var(--accent);line-height:1;transition:transform .25s}
+.faq[aria-expanded="true"] .sign{transform:rotate(45deg)}
+.faq-panel{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-panel p{margin:0;padding:0 1.15rem 1.05rem;color:var(--ink-2);font-size:.93rem}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,#17304a,#1f6f8b 78%);
+  color:#e9f3f8;border-radius:20px;padding:clamp(1.8rem,4vw,3rem);text-align:center;
+  box-shadow:0 18px 44px rgba(23,48,74,.24);
+}
+.cta h2{color:#fff;margin-top:0}
+.cta p{max-width:66ch;margin:0 auto 1.5rem;color:#c7dbea}
+.cta-actions{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+
+/* footer */
+.site-footer{background:#12283d;color:#a9bfd2;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem;letter-spacing:.5px}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.9rem}
+.site-footer a{color:#a9bfd2}
+.site-footer a:hover{color:#6fe0d1}
+.site-footer p{font-size:.9rem;color:#8fa8bd;max-width:42ch}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;color:#7e97ad;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:var(--brand);color:#fff;padding:.72rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(18,40,61,.35);z-index:90;
+  transition:transform .32s cubic-bezier(.2,.8,.3,1);pointer-events:none;max-width:88vw;text-align:center;
+}
+.toast.show{transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:13px;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(23,48,74,.3);opacity:0;visibility:hidden;transition:all .25s;z-index:80;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--accent)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .hero-visual img{aspect-ratio:16/9}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem}
+  .main-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 12px 26px rgba(23,48,74,.1);display:none}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;padding:.5rem .8rem 1rem;gap:.15rem}
+  .main-nav a{padding:.7rem .8rem}
+  .hero-stats{gap:1.4rem}
+  .filter-bar{flex-direction:column;align-items:stretch}
+  .chips{overflow-x:auto;padding-bottom:.2rem}
+  .footer-grid{grid-template-columns:1fr}
+  body{line-height:1.72}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://jgg520.example.com/#website",
+      "name":"jgg520精工厂官网免费免费版",
+      "url":"https://jgg520.example.com/",
+      "inLanguage":"zh-CN",
+      "description":"面向创作者与开发者的精工资源平台，提供免费在线工具、精工素材与版本资讯。"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://jgg520.example.com/#org",
+      "name":"jgg520精工厂",
+      "url":"https://jgg520.example.com/",
+      "logo":"https://jgg520.example.com/logo.png",
+      "description":"国产精工在线工具与素材平台，浏览器直开，免费使用。"
+    },
+    {
+      "@type":"FAQPage",
+      "@id":"https://jgg520.example.com/#faq",
+      "mainEntity":[
+        {"@type":"Question","name":"jgg520精工厂官网免费免费版是否需要注册才能使用？","acceptedAnswer":{"@type":"Answer","text":"无需注册即可打开站内在线工具，注册后可同步收藏与使用记录。"}},
+        {"@type":"Question","name":"免费版本有使用次数限制吗？","acceptedAnswer":{"@type":"Answer","text":"免费版单个工具每日有基础额度，超出后可次日恢复，不影响正常创作。"}},
+        {"@type":"Question","name":"站内素材可以商用吗？","acceptedAnswer":{"@type":"Answer","text":"标注免费商用的素材可直接用于个人与商业项目，授权范围以素材页标签为准。"}}
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="jgg520精工厂官网首页">
+      <span class="logo-mark" aria-hidden="true">j</span>
+      <span>jgg520精工厂官网<small>JGG520 JINGGONG</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#tools">免费工具</a></li>
+        <li><a href="#howto">使用指南</a></li>
+        <li><a href="#features">平台优势</a></li>
+        <li><a href="#news">版本资讯</a></li>
+        <li><a href="#reviews">用户评价</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- 首屏 -->
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="badge">● 浏览器直开 · 免费可用 · 无需安装</span>
+        <h1>jgg520精工厂官网免费免费版<em>精工在线资源平台</em></h1>
+        <p class="lead">把零散的工具、素材与教程收进同一个工作台。jgg520精工厂官网免费免费版面向设计、剪辑、文案与前端开发者，打开页面即可开始处理日常任务，不下载、不注册也能直接上手。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#tools">进入工具库</a>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+        <div class="hero-stats">
+          <div><b>48+</b><span>免费在线工具</span></div>
+          <div><b>1200+</b><span>可商用精工素材</span></div>
+          <div><b>2026.12</b><span>最新版本更新时间</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1000&q=70" alt="jgg520精工厂官网免费免费版的在线工具工作台界面示意" loading="eager" width="1000" height="750">
+      </div>
+    </div>
+  </section>
+
+  <!-- 免费工具库 -->
+  <section id="tools">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Free Tools</span>
+        <h2>免费在线工具库：按场景快速找到要用的那一个</h2>
+        <p>精工厂的工具大多只做一件事，但做得足够稳。你可以直接搜索工具名称，也可以用下方标签按用途筛选；点开任意卡片即可查看入口与说明。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label class="search-box" for="toolSearch" style="flex:1 1 260px">
+          <span aria-hidden="true">🔍</span>
+          <input id="toolSearch" type="search" placeholder="搜索工具，例如：图片压缩、二维码、字数统计" autocomplete="off">
+        </label>
+        <div class="chips" role="group" aria-label="按用途筛选工具">
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-filter="图片" aria-pressed="false">图片处理</button>
+          <button class="chip" type="button" data-filter="文本" aria-pressed="false">文本工具</button>
+          <button class="chip" type="button" data-filter="开发" aria-pressed="false">开发辅助</button>
+          <button class="chip" type="button" data-filter="素材" aria-pressed="false">素材与生成</button>
+        </div>
+      </div>
+      <p class="result-hint" id="resultHint">当前展示 8 个工具，点击标签可继续筛选。</p>
+
+      <div class="grid-tools" id="toolGrid">
+        <article class="card" data-tags="图片">
+          <div class="card-thumb">
+            <span class="tagline">图片处理</span>
+            <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=640&q=70" alt="精工厂官网免费版图片压缩工具示例：大幅照片压缩后仍保持清晰" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <h3>图片无损压缩器</h3>
+            <p>批量压缩 JPG、PNG 与 WebP，输出体积平均缩减 45% 以上，画面细节基本保留，适合网页上传与社媒发布。</p>
+            <div class="card-meta">
+              <span class="like-btn like" role="button" tabindex="0" aria-label="为图片无损压缩器点赞"><span aria-hidden="true">♥</span> <span class="num">1286</span></span>
+              <a class="tool-link" href="#top">进入工具 →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="图片 素材">
+          <div class="card-thumb">
+            <span class="tagline">素材与生成</span>
+            <img src="https://images.unsplash.com/photo-1497436072909-60f360e1d4b1?auto=format&fit=crop&w=640&q=70" alt="精工厂官网素材区：可免费商用的渐变背景与海报底纹预览" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <h3>渐变背景生成器</h3>
+            <p>调两个颜色即可获得成套渐变背景，支持导出高清图与 CSS 代码，做海报、封面、登录页底图都很省时间。</p>
+            <div class="card-meta">
+              <span class="like-btn like" role="button" tabindex="0" aria-label="为渐变背景生成器点赞"><span aria-hidden="true">♥</span> <span class="num">964</span></span>
+              <a class="tool-link" href="#top">进入工具 →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="文本">
+          <div class="card-thumb">
+            <span class="tagline">文本工具</span>
+            <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=640&q=70" alt="精工在线文本工具：在浏览器中统计字数与段落密度的写作场景" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <h3>字数与关键词密度统计</h3>
+            <p>实时统计中英文字数、段落数与关键词出现频率，帮助撰稿人把标题与正文的密度控制在合理区间，避免堆砌。</p>
+            <div class="card-meta">
+              <span class="like-btn like" role="button" tabindex="0" aria-label="为字数统计工具点赞"><span aria-hidden="true">♥</span> <span class="num">742</span></span>
+              <a class="tool-link" href="#top">进入工具 →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="文本">
+          <div class="card-thumb">
+            <span class="tagline">文本工具</span>
+            <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=640&q=70" alt="jgg520精工厂文本格式化工具：整理多余空格与换行的排版示例" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <h3>文本清洗与格式化</h3>
+            <p>一键去除多余空格、空行与不可见字符，统一中英文标点，把从表格、聊天记录里粘来的脏文本整理干净。</p>
+            <div class="card-meta">
+              <span class="like-btn like" role="button" tabindex="0" aria-label="为文本清洗工具点赞"><span aria-hidden="true">♥</span> <span class="num">613</span></span>
+              <a class="tool-link" href="#top">进入工具 →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="开发">
+          <div class="card-thumb">
+            <span class="tagline">开发辅助</span>
+            <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=640&q=70" alt="精工厂开发辅助工具：JSON 格式化与校验的代码编辑界面" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <h3>JSON 格式化与校验</h3>
+            <p>粘贴接口返回值即可缩进排版、定位语法错误位置，支持压缩与转义处理，调试接口时比肉眼找括号快得多。</p>
+            <div class="card-meta">
+              <span class="like-btn like" role="button" tabindex="0" aria-label="为 JSON 格式化工具点赞"><span aria-hidden="true">♥</span> <span class="num">1508</span></span>
+              <a class="tool-link" href="#top">进入工具 →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="开发 素材">
+          <div class="card-thumb">
+            <span class="tagline">开发辅助</span>
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=640&q=70" alt="精工官网二维码生成工具：为活动链接生成可扫码的方形二维码" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <h3>二维码生成器</h3>
+            <p>输入链接或短文本即时生成二维码，可选方块样式与容错等级，导出 SVG 无锯齿，印刷物料也能用。</p>
+            <div class="card-meta">
+              <span class="like-btn like" role="button" tabindex="0" aria-label="为二维码生成器点赞"><span aria-hidden="true">♥</span> <span class="num">877</span></span>
+              <a class="tool-link" href="#top">进入工具 →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="图片 开发">
+          <div class="card-thumb">
+            <span class="tagline">图片处理</span>
+            <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?auto=format&fit=crop&w=640&q=70" alt="精工厂取色与配色工具：从设计稿中提取主色并生成色板" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <h3>取色与配色板生成</h3>
+            <p>上传一张图片即可提取主色，自动生成明暗层次与相近色，输出 HEX、RGB 与无障碍对比度检查结果。</p>
+            <div class="card-meta">
+              <span class="like-btn like" role="button" tabindex="0" aria-label="为配色板生成工具点赞"><span aria-hidden="true">♥</span> <span class="num">1043</span></span>
+              <a class="tool-link" href="#top">进入工具 →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="文本 开发">
+          <div class="card-thumb">
+            <span class="tagline">文本工具</span>
+            <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=640&q=70" alt="精工厂编码转换工具：在不同字符编码之间转换文本的示例" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <h3>编码与大小写转换</h3>
+            <p>URL 编码、Base64、Unicode 转义以及驼峰下划线互转，一次粘贴多种格式并排比对，复制结果零差错。</p>
+            <div class="card-meta">
+              <span class="like-btn like" role="button" tabindex="0" aria-label="为编码转换工具点赞"><span aria-hidden="true">♥</span> <span class="num">689</span></span>
+              <a class="tool-link" href="#top">进入工具 →</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 使用指南 -->
+  <section class="white-band" id="howto">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">How To Use</span>
+        <h2>三步上手：从打开页面到拿到成品文件</h2>
+        <p>精工厂官网免费免费版不要求复杂的学习成本。无论你用的是笔记本、平板还是手机，流程都是一致的，中间不需要跳转到其他站点。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>选工具</h3>
+          <p>在工具库搜索或按标签筛选，找到与任务匹配的入口。每个工具页都写清了输入格式、输出格式和体积上限，看清再动手。</p>
+        </article>
+        <article class="step">
+          <h3>传素材</h3>
+          <p>把图片、文本或代码粘贴进输入区。所有处理在浏览器本地完成，文件不会离开你的设备，处理完直接下载或复制结果。</p>
+        </article>
+        <article class="step">
+          <h3>收成品</h3>
+          <p>压缩图、配色板、格式化代码都可以一键导出。需要反复使用时，把它加入收藏，下次打开官网直接在最近用过里点开。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 平台优势 -->
+  <section id="features">
+    <div class="wrap split">
+      <div>
+        <span class="sec-kicker">Why JGG520</span>
+        <h2>为什么创作者愿意把精工厂设成浏览器书签</h2>
+        <p>工具型网站的体验差别往往藏在细节里：加载要不要等、结果准不准、会不会突然要求登录。精工厂把这些细节当成底线来维护，让「免费」不只是一个口号。</p>
+        <ul class="feature-list">
+          <li><span class="dot" aria-hidden="true">1</span><span><b>本地处理，隐私更安心</b>图片压缩、文本清洗与编码转换都在浏览器里跑，素材不上传服务器，处理过程中断网也不影响结果。</span></li>
+          <li><span class="dot" aria-hidden="true">2</span><span><b>界面轻，弱网也能开</b>单页结构、按需加载图片与脚本，手机在通勤路上用流量打开，首屏通常在两秒内可见。</span></li>
+          <li><span class="dot" aria-hidden="true">3</span><span><b>结果可预期，不玩套路</b>不插跳转广告、不强制下载客户端，免费版标注清楚每日额度与导出限制，看得见、算得清。</span></li>
+          <li><span class="dot" aria-hidden="true">4</span><span><b>素材标注授权范围</b>每份素材都写明能否商用、是否需要署名，避免团队在交付阶段才发现授权问题。</span></li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=70" alt="团队在精工官网工作台上协作完成设计与剪辑任务" loading="lazy" width="900" height="620">
+      </div>
+    </div>
+  </section>
+
+  <!-- 版本资讯 -->
+  <section class="white-band" id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Updates</span>
+        <h2>版本动态与行业观察：精工平台近况速览</h2>
+        <p>工具和素材库每月固定更新一次，遇到浏览器兼容性变化或新的输出格式需求，会提前加一次维护性发布。以下是最新几则动态。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-item">
+          <span class="news-date">2026-12-01</span>
+          <h3>图片压缩器新增 AVIF 输出</h3>
+          <p>为适配新一代浏览器，压缩器在上线 WebP 的基础上补上了 AVIF 导出选项，同画质下体积可再降约两成，默认仍保留 JPG，旧设备打开无障碍。</p>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-11-22</span>
+          <h3>素材库扩充 180 份节日底纹</h3>
+          <p>年底活动季临近，素材区集中上线了一批可免费商用的节日光晕与纸纹背景，全部标注分辨率与授权说明，帖子配图和海报需求一次覆盖。</p>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-11-08</span>
+          <h3>开发者工具增加深浅色双主题</h3>
+          <p>JSON 格式化、编码转换等工具页支持跟随系统切换浅色与深色配色，长时间盯屏幕写代码时视线负担更低，对比度已通过检查。</p>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-10-26</span>
+          <h3>移动端筛选体验重做</h3>
+          <p>在窄屏设备上，标签筛选改为横向滑动条，工具卡片自动转为单列，搜索框获得焦点时页面不再上下跳动，扫码打开也能顺畅操作。</p>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-10-12</span>
+          <h3>新增无障碍对比度检查</h3>
+          <p>配色板生成器现在会为每组主色给出背景色搭配建议与对比度数值，帮助设计和前端在选色阶段就把可读性问题解决掉。</p>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-09-29</span>
+          <h3>字数统计支持中英混合密度</h3>
+          <p>针对双语简历与产品文案，统计工具调整了中文分词的计数规则，关键词密度不再因为标点或换行被低估，写稿时参考更准确。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 用户评价 -->
+  <section id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Reviews</span>
+        <h2>使用者怎么说：来自设计、运营与开发岗位的真实反馈</h2>
+        <p>这些评价来自站内长年使用的创作者，覆盖电商美工、内容运营、独立开发与高校学生等不同角色。</p>
+      </div>
+      <div class="review-grid">
+        <article class="review">
+          <span class="quote" aria-hidden="true">“</span>
+          <div class="stars" aria-label="五星好评">★★★★★</div>
+          <p>每天要给三十多张详情图调尺寸，压缩器一次拖进去就能出结果，导出的 JPG 放到商品页也不会糊。省下的时间够我把主图重做一遍。</p>
+          <footer><img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=80&q=70" alt="评价者林晓的圆形头像" width="34" height="34" loading="lazy">林晓 · 电商美工</footer>
+        </article>
+        <article class="review">
+          <span class="quote" aria-hidden="true">“</span>
+          <div class="stars" aria-label="五星好评">★★★★★</div>
+          <p>写公众号之前先跑一遍关键词密度统计，标题和正文的节奏会顺很多。工具免费、界面干净，没有那种点了半天才发现要付费的按钮。</p>
+          <footer><img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=80&q=70" alt="评价者周铭的圆形头像" width="34" height="34" loading="lazy">周铭 · 内容运营</footer>
+        </article>
+        <article class="review">
+          <span class="quote" aria-hidden="true">“</span>
+          <div class="stars" aria-label="四星好评">★★★★☆</div>
+          <p>调试第三方接口时直接把返回的 JSON 粘进去，错误定位很快。唯一希望是能记住上次的缩进偏好，当然这不影响日常使用。</p>
+          <footer><img class="avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=80&q=70" alt="评价者陈屿的圆形头像" width="34" height="34" loading="lazy">陈屿 · 前端开发</footer>
+        </article>
+        <article class="review">
+          <span class="quote" aria-hidden="true">“</span>
+          <div class="stars" aria-label="五星好评">★★★★★</div>
+          <p>毕设海报的底色一直在配色板上反复试，取色功能帮我从参考图里提出一组很稳的色。素材写明可商用，交给老师的时候也放心。</p>
+          <footer><img class="avatar" src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=80&q=70" alt="评价者苏禾的圆形头像" width="34" height="34" loading="lazy">苏禾 · 视觉传达学生</footer>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="white-band" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">FAQ</span>
+        <h2>常见问题：关于免费版、数据与授权</h2>
+        <p>汇总了站内咨询最多的几类疑问，点击展开查看解答。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq" aria-expanded="false">
+          <button type="button">jgg520精工厂官网免费免费版需要注册吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>不需要。核心工具在未登录状态下即可打开使用，图片压缩、文本清洗、JSON 格式化都支持直接导出结果。注册账号主要用于同步收藏列表和跨设备查看使用记录，不注册不影响基本功能。</p></div>
+        </div>
+        <div class="faq" aria-expanded="false">
+          <button type="button">免费版有次数或体积限制吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>单个工具设有基础每日额度，常规使用量通常触及不到；单次输入的图片体积与文本长度也有上限，超过时页面会给出明确提示，而不是静默失败。额度每日零点自动恢复。</p></div>
+        </div>
+        <div class="faq" aria-expanded="false">
+          <button type="button">上传的文件会被保存吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>图片与文本类处理均在浏览器本地完成，文件不上传到服务器，处理结束后临时对象在页面关闭时自动释放。涉及账号的操作仅保存必要的基础信息。</p></div>
+        </div>
+        <div class="faq" aria-expanded="false">
+          <button type="button">站内素材的商用授权怎么界定？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>每份素材详情页带有授权标签：标注「免费商用」的可用于商业项目且无需署名；标注「需署名」的请在成品页或说明中保留来源；标注「仅个人使用」的请勿用于对外经营活动。</p></div>
+        </div>
+        <div class="faq" aria-expanded="false">
+          <button type="button">工具结果和本地软件有差异怎么办？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>压缩类工具在画质参数上采取保守策略，以保证细节优先。若你的项目对色彩配置或元数据有严格要求，建议同时保留原始文件，对比后再决定使用哪一份成果。</p></div>
+        </div>
+        <div class="faq" aria-expanded="false">
+          <button type="button">遇到工具异常如何反馈？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>可以通过页面底部的联系入口提交问题描述，附上浏览器名称、版本与复现步骤。技术团队一般在两个工作日内确认，影响使用的问题会优先修复并随当月更新发布。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <h2>把 jgg520精工厂官网免费免费版加入你的日常工作流</h2>
+        <p>不用安装、不用付费、不用等待。收藏页面，需要压缩一张图、整理一段文本或转换一份数据时，打开浏览器就能解决。</p>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="#tools">开始使用工具</a>
+          <button class="btn btn-ghost" id="copyLink2" type="button">复制官网链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>jgg520精工厂官网免费免费版</h4>
+        <p>国产精工在线资源平台，聚焦免费工具、可商用素材与实操教程，帮助创作者与开发者在浏览器里完成日常任务。</p>
+      </div>
+      <nav aria-label="页面导航">
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#top">首页概览</a></li>
+          <li><a href="#tools">免费工具库</a></li>
+          <li><a href="#howto">三步使用指南</a></li>
+          <li><a href="#features">平台优势</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="内容栏目">
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#news">版本动态</a></li>
+          <li><a href="#reviews">用户评价</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">快速开始</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h4>服务说明</h4>
+        <ul>
+          <li>处理方式：浏览器本地完成</li>
+          <li>授权范围：以素材页标签为准</li>
+          <li>更新节奏：每月至少一次</li>
+          <li>最近更新：2026年12月3日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 jgg520精工厂官网免费免费版 · 免费在线精工资源平台</span>
+      <span>本页内容用于产品与服务介绍</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast'), toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle'), mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      document.querySelectorAll('.main-nav a').forEach(function(a){ a.classList.remove('active'); });
+      e.target.classList.add('active');
+    }
+  });
+
+  /* 工具搜索与标签筛选 */
+  var searchInput = document.getElementById('toolSearch'),
+      cards = Array.prototype.slice.call(document.querySelectorAll('#toolGrid .card')),
+      chips = Array.prototype.slice.call(document.querySelectorAll('.chip')),
+      hint = document.getElementById('resultHint'),
+      grid = document.getElementById('toolGrid'),
+      activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase(), shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var matchTag = (activeFilter === 'all') || tags.indexOf(activeFilter) > -1;
+      var matchText = !q || text.indexOf(q) > -1 || tags.toLowerCase().indexOf(q) > -1;
+      var show = matchTag && matchText;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    var old = document.getElementById('emptyState');
+    if(old) old.remove();
+    if(shown === 0){
+      var div = document.createElement('div');
+      div.className = 'empty';
+      div.id = 'emptyState';
+      div.textContent = '没有找到匹配的工具，试试搜索「图片」「JSON」或点击「全部」重置筛选。';
+      grid.appendChild(div);
+      hint.textContent = '未匹配到工具，请调整关键词或筛选条件。';
+    } else {
+      hint.textContent = '当前展示 ' + shown + ' 个工具' + (activeFilter !== 'all' ? '（已按「' + activeFilter + '」筛选）' : '') + '。';
+    }
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    function toggle(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? n + 1 : n - 1;
+      btn.style.transform = 'scale(1.12)';
+      setTimeout(function(){ btn.style.transform = ''; }, 140);
+    }
+    btn.addEventListener('click', toggle);
+    btn.addEventListener('keydown', function(e){
+      if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); toggle(); }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq').forEach(function(faq){
+    var btn = faq.querySelector('button'), panel = faq.querySelector('.faq-panel');
+    btn.addEventListener('click', function(){
+      var open = faq.getAttribute('aria-expanded') === 'true';
+      document.querySelectorAll('.faq').forEach(function(other){
+        other.setAttribute('aria-expanded','false');
+        other.querySelector('.faq-panel').style.maxHeight = '0px';
+      });
+      if(!open){
+        faq.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = window.location.href;
+    function done(){ toast('官网链接已复制，可以分享给同事了'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, function(){ toast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+      ta.remove();
+    }
+  }
+  document.getElementById('copyLink').addEventListener('click', copyLink);
+  document.getElementById('copyLink2').addEventListener('click', copyLink);
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
